@@ -1,0 +1,99 @@
+:root{
+  --teal:#0f766e; --teal-dark:#115e59; --teal-light:#ccfbf1; --ink:#1f2937; --muted:#5b6b7a;
+  --bg:#ffffff; --bg-alt:#f2f8f7; --line:#dbe7e4; --warn:#b45309; --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:var(--bg);line-height:1.65;
+  font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI","Malgun Gothic","Apple SD Gothic Neo",sans-serif}
+a{color:var(--teal-dark)}
+.container{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:760px}
+.center{text-align:center}
+.site-header{position:sticky;top:0;background:rgba(255,255,255,.95);border-bottom:1px solid var(--line);z-index:10}
+.header-inner{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:16px}
+.logo{font-weight:800;font-size:1.25rem;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo-mark{background:var(--teal);color:#fff;width:32px;height:32px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center}
+.site-nav{display:flex;align-items:center;gap:24px}
+.site-nav a{color:var(--ink);text-decoration:none;font-weight:600}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:8px;font-size:1.1rem;padding:6px 12px;cursor:pointer}
+.btn{display:inline-block;background:var(--teal);color:#fff!important;padding:12px 22px;border-radius:10px;
+  text-decoration:none;font-weight:700;border:1px solid var(--teal);cursor:pointer;font-size:1rem}
+.btn:hover{background:var(--teal-dark)}
+.btn-ghost{background:transparent;color:var(--teal-dark)!important}
+.btn-small{padding:8px 16px}
+.hero{background:linear-gradient(160deg,#ecfdf9,#f2f8f7 60%,#ffffff);padding:72px 0 64px}
+.hero-small{padding:56px 0 40px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+h1{font-size:2.5rem;line-height:1.25;margin:.2em 0 .5em;letter-spacing:-.02em}
+h1 em{color:var(--teal);font-style:normal}
+h2{font-size:1.9rem;line-height:1.35;margin:.2em 0 .6em;letter-spacing:-.01em}
+h3{margin:.3em 0 .5em}
+.lead{font-size:1.15rem}
+.eyebrow{color:var(--teal);font-weight:800;letter-spacing:.12em;font-size:.8rem;margin:0 0 8px}
+.section{padding:64px 0}
+.section-alt{background:var(--bg-alt)}
+.section-lead{color:var(--muted);max-width:720px}
+.grid{display:grid;gap:20px;margin-top:32px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.plain-list{list-style:none;padding:0}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.card p{color:var(--muted)}
+.num{color:var(--teal);font-weight:800;display:block;margin-bottom:8px}
+.problem{font-weight:600}
+.callout{background:var(--teal-light);border-radius:var(--radius);padding:24px;margin-top:32px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.score-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 12px 32px rgba(15,118,110,.10)}
+.score-card-title{margin:0;color:var(--muted)}
+.score-big{font-size:1.2rem}
+.score-big strong{font-size:2rem;color:var(--teal-dark)}
+.badge-warn{background:#fef3c7;color:var(--warn);border-radius:999px;padding:2px 12px;font-weight:700;font-size:.9rem}
+.score-row{display:grid;grid-template-columns:150px 1fr 36px;align-items:center;gap:12px;margin:12px 0;font-size:.95rem}
+.bar{background:#e5efed;border-radius:999px;height:10px;overflow:hidden;display:block}
+.bar-fill{display:block;height:100%;background:var(--teal);border-radius:999px}
+.w82{width:82%}.w56{width:56%}.w48{width:48%}.w39{width:39%}.w78{width:78%}
+.score-note,.note{color:var(--muted)}
+.score-card-label{font-weight:700;margin:0 0 8px}
+.role{color:var(--teal-dark);font-weight:700}
+.tags{color:var(--muted)}
+.meta{color:var(--teal-dark);font-weight:700;font-size:.9rem}
+.article h1{font-size:2.1rem}
+.article h2{font-size:1.45rem;margin-top:1.6em}
+.faq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px 20px;margin:12px 0}
+.faq summary{font-weight:700;cursor:pointer}
+.contact-form{display:grid;gap:18px;margin-top:28px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px}
+.contact-form label{font-weight:700;display:grid;gap:8px}
+.contact-form input,.contact-form select,.contact-form textarea{
+  font:inherit;padding:12px 14px;border:1px solid #cbd5d1;border-radius:10px;width:100%;background:#fff;color:var(--ink)}
+.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{outline:2px solid var(--teal);outline-offset:1px}
+.honeypot{display:none!important}
+.consent{background:var(--bg-alt);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.consent ul{margin:8px 0;padding-left:20px;color:var(--muted)}
+.consent-check{display:flex!important;grid-template-columns:none;gap:10px;align-items:flex-start;font-weight:600}
+.consent-check input{width:auto;margin-top:5px}
+.btn-submit{justify-self:start}
+.site-footer{background:#0b2e2a;color:#d7e8e4;padding:48px 0 24px}
+.site-footer a{color:#99f6e4}
+.footer-inner{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px}
+.footer-logo{font-weight:800;font-size:1.2rem;color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:32px;padding-top:16px;color:#9db8b2;font-size:.9rem}
+@media (max-width:900px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid,.split{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .container{padding:0 20px}
+  h1{font-size:1.9rem} h2{font-size:1.5rem}
+  .hero{padding:48px 0 40px} .section{padding:44px 0}
+  .grid-3,.grid-4{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr}
+  .score-row{grid-template-columns:118px 1fr 32px;font-size:.88rem}
+  .nav-toggle{display:block}
+  .site-nav{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;flex-direction:column;
+    align-items:stretch;padding:16px 24px;border-bottom:1px solid var(--line);gap:14px}
+  .site-nav.open{display:flex}
+  .contact-form{padding:20px}
+  .btn-submit{justify-self:stretch;text-align:center}
+}

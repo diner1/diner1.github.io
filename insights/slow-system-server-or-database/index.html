@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>느려진 사내 프로그램, 서버 문제일까요 DB 문제일까요? | AIProCare Insight</title>
+<meta name="description" content="느려진 업무 프로그램의 원인을 서버, DB, 네트워크, 애플리케이션 관점에서 구분하는 방법을 안내합니다.">
+<link rel="canonical" href="https://aiprocare.ai/insights/slow-system-server-or-database/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aiprocare.ai/insights/slow-system-server-or-database/">
+<meta property="og:site_name" content="AIProCare">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="느려진 사내 프로그램, 서버 문제일까요 DB 문제일까요? | AIProCare Insight">
+<meta property="og:description" content="느려진 업무 프로그램의 원인을 서버, DB, 네트워크, 애플리케이션 관점에서 구분하는 방법을 안내합니다.">
+<meta name="twitter:card" content="summary">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action https://formsubmit.co; base-uri 'self'; object-src 'none'">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="/"><span class="logo-mark" aria-hidden="true">A</span>AIProCare</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="메뉴 열기">☰</button>
+    <nav id="site-nav" class="site-nav" aria-label="주요 메뉴">
+      <a href="/health-check/">시스템 건강검진</a>
+      <a href="/insights/">인사이트</a>
+      <a class="btn btn-small" href="/#contact">상담 신청</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<article class="section">
+  <div class="container narrow article">
+    <p><a href="/insights/">← AIProCare Insight</a></p>
+    <p class="meta">성능 진단 · 4분 읽기</p>
+    <h1>느려진 사내 프로그램, 서버 문제일까요 DB 문제일까요?</h1>
+    <p class="lead">사내 프로그램이 느려졌다고 해서 서버를 먼저 교체하면 해결되지 않는 경우가 많습니다. 사용자가 체감하는 속도 저하는 DB 조회, 데이터 증가, 네트워크, 프로그램 구조가 복합적으로 작용한 결과일 수 있습니다.</p>
+    <h2>느려지는 시점과 범위를 먼저 기록하세요</h2>
+    <p>모든 화면이 느린지, 특정 조회 화면만 느린지, 월말·학기 초처럼 사용자가 몰릴 때만 느린지부터 확인해야 합니다. 이 정보만으로도 원인 범위를 크게 줄일 수 있습니다.</p>
+    <p>특정 화면에서만 오래 걸린다면 복잡한 SQL, 인덱스 부재, 불필요한 대량 조회를 우선 의심합니다. 모든 기능이 동시에 느려졌다면 서버 자원, DB 연결 수, 저장장치, 네트워크 상황을 함께 확인해야 합니다.</p>
+    <h2>DB 문제가 되는 대표적인 경우</h2>
+    <p>데이터가 누적되면서 조회 대상이 커졌는데 오래된 쿼리가 그대로인 경우가 많습니다. 같은 데이터를 여러 번 읽거나, 조건 없이 전체 기간을 조회하거나, 필요한 인덱스가 없는 경우 응답 시간이 급격히 늘어납니다.</p>
+    <p>중복 데이터, 불용 로그, 연결되지 않은 Orphan 데이터도 DB 용량과 관리 복잡도를 키웁니다. 삭제는 즉시 진행하지 않고, 보존·검증 기간을 둔 뒤 안전하게 처리해야 합니다.</p>
+    <h2>서버 교체 전에 할 수 있는 개선</h2>
+    <p>읽기 전용 분석으로 CPU·메모리·디스크 사용률과 DB 대기 구간을 비교하면 병목 위치를 찾을 수 있습니다. 조회 쿼리 개선, 인덱스 검토, 오래된 데이터 분리, 연결 설정 조정만으로 체감 속도가 개선되는 사례도 적지 않습니다.</p>
+    <p>Production 환경을 바로 건드리기보다 별도 검증 환경에서 개선안을 테스트하고, 사용자 업무 시나리오로 확인한 뒤 적용 여부를 결정하는 것이 안전합니다.</p>
+  </div>
+</article>
+<section class="section section-alt">
+  <div class="container narrow center">
+    <p class="eyebrow">AIPROCARE SYSTEM HEALTH CHECK</p>
+    <h2>우리 시스템의 답은 진단 후에 정할 수 있습니다.</h2>
+    <p>AIProCare가 유지 · 개선 · 교체가 필요한 영역을 먼저 구분해드립니다.</p>
+    <p><a class="btn" href="/#contact">시스템 건강검진 신청 →</a></p>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <p class="footer-logo">AIProCare</p>
+      <p>Professional AI System Care</p>
+    </div>
+    <div>
+      <p><strong>배형준 프로</strong></p>
+      <p>전화: <a href="tel:+82-10-8914-2924">010-8914-2924</a></p>
+      <p>이메일: <a href="mailto:diner2002@gmail.com">diner2002@gmail.com</a></p>
+    </div>
+    <div>
+      <p><a href="/health-check/">시스템 건강검진</a></p>
+      <p><a href="/insights/">인사이트</a></p>
+      <p><a href="/privacy/">개인정보처리방침</a></p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© <span class="year">2026</span> AIProCare. All rights reserved.</p>
+  </div>
+</footer>
+<script src="/assets/main.js" defer></script>
+</body>
+</html>
