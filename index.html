@@ -2,6 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<meta name="theme-color" content="#050a14">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AIProCare | AI 시스템 건강검진</title>
 <meta name="description" content="AI 기반 노후 시스템 진단, DB 정비, 성능 개선 및 운영 안정화 서비스">
@@ -22,14 +23,18 @@
 </script>
 </head>
 <body>
+<canvas id="bg-net" aria-hidden="true"></canvas>
 <header class="site-header">
   <div class="container header-inner">
-    <a class="logo" href="/"><span class="logo-mark" aria-hidden="true">A</span>AIProCare</a>
+    <a class="logo" href="/"><span class="logo-mark" aria-hidden="true">A</span><span>AIProCare<small>AI SYSTEM CARE</small></span></a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="메뉴 열기">☰</button>
     <nav id="site-nav" class="site-nav" aria-label="주요 메뉴">
+      <a href="/#services">서비스</a>
       <a href="/health-check/">시스템 건강검진</a>
+      <a href="/#process">진행 과정</a>
+      <a href="/#expert">전문가 소개</a>
       <a href="/insights/">인사이트</a>
-      <a class="btn btn-small" href="/#contact">상담 신청</a>
+      <a class="btn btn-small" href="/#contact">무료 상담 신청</a>
     </nav>
   </div>
 </header>
@@ -42,6 +47,11 @@
       <h1>오래된 시스템, 교체하기 전에 <em>AI로 먼저 진단하세요.</em></h1>
       <p class="lead">AIProCare는 기존 시스템과 DB를 AI 기반으로 분석하여 <strong>살릴 것 · 고칠 것 · 바꿀 것</strong>을 찾아드립니다.</p>
       <p>학원 · 학교 · 동네병원 · 소규모 사업장의 온라인 운영을 위한 진단 서비스입니다. 속도 저하 · 로그인/계정 장애 · 온라인 DB 접속 문제부터 살펴봅니다.</p>
+      <div class="stats">
+        <div class="stat"><strong><i>30년+</i></strong><span>IT 현장 경력</span></div>
+        <div class="stat"><strong><i>Read Only</i></strong><span>무중단 안전 진단</span></div>
+        <div class="stat"><strong><i>AI + 전문가</i></strong><span>분석과 판단의 결합</span></div>
+      </div>
       <p class="hero-cta"><a class="btn" href="#contact">AI 시스템 건강검진 받기 →</a> <a class="btn btn-ghost" href="/health-check/">건강검진 알아보기</a></p>
     </div>
     <div class="score-card" aria-label="예시 시스템 건강점수">
@@ -97,7 +107,7 @@
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="services">
   <div class="container">
     <p class="eyebrow">WHAT WE DO</p>
     <h2>진단에서 안정적인 운영까지, 필요한 만큼 함께합니다.</h2>
@@ -142,7 +152,7 @@
   </div>
 </section>
 
-<section class="section section-alt">
+<section class="section section-alt" id="process">
   <div class="container">
     <p class="eyebrow">SAFE BY DESIGN</p>
     <h2>AIProCare 진행 과정</h2>
@@ -180,7 +190,7 @@
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="expert">
   <div class="container narrow">
     <p class="eyebrow">WHEN IT MANAGEMENT FEELS OVERWHELMING</p>
     <h2>IT 관리가 막막할 때, 배형준 프로가 함께 판단합니다.</h2>
