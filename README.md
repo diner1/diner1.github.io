@@ -6,7 +6,7 @@ ChatGPT Sites에서 떼어내 뮤가 직접 관리하기 위한 정적 사이트
 ## 파일 구조
 
 - `index.html` — 메인 (상담 신청 폼 #contact 포함)
-- `health-check/index.html` — 시스템 건강검진
+- `health-check/index.html` — 시스템 무상 진단
 - `insights/index.html` — 인사이트 목록
 - `insights/<slug>/index.html` — 인사이트 글 3개
 - `privacy/index.html` — 개인정보처리방침
